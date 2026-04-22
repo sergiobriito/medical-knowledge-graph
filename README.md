@@ -1,6 +1,6 @@
 # Medical Knowledge Graph
 
-This project provides a simple pipeline to transform a portuguese medical dataset into an interactive, web-based **Knowledge Graph**. 
+This project provides a simple pipeline to transform the [MedPT](https://huggingface.co/datasets/AKCIT/MedPT) (Brazilian Portuguese medical dataset) into an interactive, web-based **Knowledge Graph**. 
 It extracts relationships between medical specialties, health conditions, questions, and answers, then visualizes them using a HTML simulation.
 
 This project is for study purposes only.
